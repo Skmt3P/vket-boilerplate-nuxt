@@ -50,7 +50,7 @@
     "eslint": "^10.17.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
-    "stylelint": "17.16.0"
+    "stylelint": "18.2.0"
   },
   "lint-staged": {
     "layers/**/*.+(js|ts|tsx|vue)": [
