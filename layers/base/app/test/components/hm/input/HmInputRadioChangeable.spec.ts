@@ -1,6 +1,6 @@
 import { mount } from '@vue/test-utils'
 import { describe, it, test, expect, vi } from 'vitest'
-import { defineComponent, h } from 'vue'
+import { defineComponent, h, toRaw } from 'vue'
 import HmInputRadioChangeable from '#base/app/components/hm/input/HmInputRadioChangeable.vue'
 
 const radioWatch = vi.hoisted(() => ({
@@ -23,7 +23,7 @@ vi.mock('vue', async (importOriginal) => {
 })
 
 const componentWatch = (options: unknown[]) =>
-  radioWatch.entries.find(entry => entry.sourceValue === options)?.callback
+  radioWatch.entries.find(entry => toRaw(entry.sourceValue) === toRaw(options))?.callback
 
 test('ref component', () => {
   expect(HmInputRadioChangeable).toBeTruthy()
