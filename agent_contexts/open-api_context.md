@@ -602,7 +602,7 @@ export const {{toCamelCase operationId}} = async (
   },
   "devDependencies": {
     "openapi-zod-client": "^1.18.3",
-    "js-yaml": "^5.6.0",
+    "js-yaml": "^5.6.2",
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^26.6.12"
   }
